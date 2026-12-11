@@ -81,8 +81,8 @@ footer{padding:28px 0 36px;font-size:12px;color:#777}.foot{display:flex;justify-
 <details><summary>Домен и хостинг входят в цену?</summary><p>Нет, домен и платный хостинг оплачиваются отдельно, если они нужны. Помогу подготовить файлы к публикации.</p></details>
 </div></div></section>
 
-<section id="contact"><div class="wrap contact"><div><div class="eyebrow">Расскажите о проекте</div><h2>Давайте создадим ваш сайт.</h2><p>Заполните короткую заявку. Она подготовит сообщение с деталями проекта. Перед публикацией сайта добавьте свой контакт в настройках ниже.</p></div>
-<form class="form" id="form"><input id="client" placeholder="Ваше имя" required><select id="kind" required><option value="">Какой сайт нужен?</option><option>Лендинг</option><option>Сайт-визитка</option><option>Сайт-каталог</option><option>Пока не определился(ась)</option></select><textarea id="brief" placeholder="Ниша, цель сайта, нужные разделы, желаемый срок"></textarea><button class="btn" type="submit">Подготовить заявку ↗</button><div class="hint" id="hint">Укажите Telegram username или email в коде сайта, чтобы подключить отправку.</div></form>
+<section id="contact"><div class="wrap contact"><div><div class="eyebrow">Расскажите о проекте</div><h2>Давайте создадим ваш сайт.</h2><p>Заполните короткую заявку. Она подготовит сообщение с деталями проекта. После заполнения заявки откроется ваш Telegram для отправки сообщения.</p></div>
+<form class="form" id="form"><input id="client" placeholder="Ваше имя" required><select id="kind" required><option value="">Какой сайт нужен?</option><option>Лендинг</option><option>Сайт-визитка</option><option>Сайт-каталог</option><option>Пока не определился(ась)</option></select><textarea id="brief" placeholder="Ниша, цель сайта, нужные разделы, желаемый срок"></textarea><button class="btn" type="submit">Подготовить заявку ↗</button><div class="hint" id="hint">Нажмите кнопку, чтобы перейти в Telegram и отправить заявку.</div></form>
 </div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> PIXEL.STUDIO · Создание сайтов</span><span>Дизайн с идеей. Сайт с задачей. ✳</span></div></footer>
@@ -92,7 +92,7 @@ burger.addEventListener('click',()=>{nav.classList.toggle('open');burger.textCon
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');burger.textContent='☰'}));
 document.getElementById('year').textContent=new Date().getFullYear();
 // Замените на свой Telegram username без @ либо заполните email.
-const TELEGRAM_USERNAME='your_username';
+const TELEGRAM_USERNAME='aiym_9405';
 const CONTACT_EMAIL='';
 document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('kind').value=a.dataset.plan}));
 document.getElementById('form').addEventListener('submit',e=>{
@@ -100,7 +100,7 @@ document.getElementById('form').addEventListener('submit',e=>{
  const msg=`Здравствуйте! Меня зовут ${document.getElementById('client').value}.\nМне нужен: ${document.getElementById('kind').value}.\nО проекте: ${document.getElementById('brief').value||'Расскажу дополнительно.'}`;
  if(TELEGRAM_USERNAME!=='your_username')window.open(`https://t.me/${TELEGRAM_USERNAME}?text=${encodeURIComponent(msg)}`,'_blank');
  else if(CONTACT_EMAIL)location.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Заявка на создание сайта')}&body=${encodeURIComponent(msg)}`;
- else {if(navigator.clipboard)navigator.clipboard.writeText(msg);document.getElementById('hint').textContent='Заявка подготовлена. Добавьте Telegram username или email в код сайта для подключения отправки.';alert('Добавьте свой Telegram username или email в код сайта, чтобы получать заявки.');}
+ else {if(navigator.clipboard)navigator.clipboard.writeText(msg);document.getElementById('hint').textContent='Текст заявки скопирован. Откройте Telegram и отправьте его.';alert('Текст заявки скопирован. Откройте Telegram и отправьте его.');}
 });
 </script>
 </body></html>
