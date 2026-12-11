@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f8f4">
+<meta name="description" content="Создание современных адаптивных сайтов под ключ: лендинги, сайты-визитки и каталоги.">
+<title>PIXEL / Сайты, которые работают</title>
+<style>
+:root{--bg:#f8f8f4;--ink:#171817;--muted:#686c67;--lime:#d7ff62;--violet:#b9a6ff;--pink:#ffb7d0;--blue:#a9d9ff;--line:#e7e8df;--white:#fff;--r:25px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#f8f8f4eF;backdrop-filter:blur(14px);border-bottom:1px solid #1718170d}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:950;letter-spacing:-.08em;font-size:22px}.logo span{display:inline-grid;place-items:center;background:var(--lime);width:32px;height:32px;border-radius:10px;margin-right:7px}.links{display:flex;gap:25px;font-size:14px;color:#555}.links a:hover{color:#000}.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;border:0;border-radius:999px;padding:13px 20px;font-weight:750;cursor:pointer;transition:.2s}.btn:hover,.navbtn:hover{transform:translateY(-2px);box-shadow:0 12px 30px #17181720}.btn.light{background:transparent;color:var(--ink);border:1px solid #cfd1c7}.burger{display:none;border:0;background:none;font-size:25px}
+.hero{padding:78px 0 65px;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.label{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);padding:8px 13px;border-radius:99px;font-size:12px;font-weight:750;color:#555}.spark{width:8px;height:8px;background:#84bd37;border-radius:50%}h1{font-size:clamp(48px,7vw,82px);line-height:.94;letter-spacing:-.08em;margin:22px 0}.marker{position:relative;z-index:0;white-space:nowrap}.marker:after{content:"";position:absolute;z-index:-1;left:-4px;right:-4px;bottom:6px;height:24%;background:var(--lime);transform:rotate(-2deg);border-radius:8px}.lead{max-width:560px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.note{font-size:12px;color:#777;margin-top:17px}
+.art{min-height:420px;position:relative;display:grid;place-items:center}.orb{position:absolute;width:min(380px,95%);aspect-ratio:1;background:var(--violet);border-radius:42% 58% 60% 40%/42% 42% 58% 58%;transform:rotate(-10deg)}.browser{position:relative;width:min(410px,94%);background:white;border:8px solid #1b1b1b;border-radius:20px;box-shadow:0 28px 60px #17181725;transform:rotate(3deg);overflow:hidden}.bar{height:31px;background:#202020;display:flex;align-items:center;gap:5px;padding:0 11px}.bar i{width:7px;height:7px;background:#fff8;border-radius:50%}.mock{padding:22px;background:#f7f7f2;min-height:280px}.mocktop{display:flex;justify-content:space-between;font-size:9px;font-weight:900;letter-spacing:.1em}.mock h2{font-size:39px;line-height:.9;letter-spacing:-.08em;max-width:270px;margin:34px 0 15px}.mock p{font-size:10px;color:#666;max-width:190px}.mockbtn{display:inline-block;background:#171817;color:white;padding:8px 12px;border-radius:99px;font-size:9px;font-weight:800}.tile{position:absolute;background:white;border-radius:15px;padding:13px 16px;box-shadow:0 12px 30px #17181718;font-size:12px;font-weight:850}.t1{top:42px;right:0;transform:rotate(5deg)}.t2{bottom:38px;left:0;background:var(--lime);transform:rotate(-6deg)}
+section{padding:70px 0}.head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:28px}.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:900;color:#7a7d75}.head h2{font-size:clamp(34px,5vw,54px);line-height:1;letter-spacing:-.07em;margin:9px 0 0}.head p{max-width:390px;color:var(--muted);margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:var(--r);padding:24px;min-height:240px;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #17181712}.ico{width:47px;height:47px;border-radius:15px;display:grid;place-items:center;font-size:22px;margin-bottom:24px}.a{background:var(--lime)}.b{background:var(--pink)}.c{background:var(--blue)}.card h3{font-size:21px;letter-spacing:-.04em;margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0}.cost{margin-top:auto;padding-top:22px;font-weight:900}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:16px}.project{background:white;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}.preview{height:235px;padding:23px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.preview:after{content:"";position:absolute;width:180px;height:180px;border:30px solid #ffffff70;border-radius:50%;right:-50px;bottom:-100px}.p1{background:var(--lime)}.p2{background:var(--pink)}.p3{background:var(--blue)}.p4{background:#252525;color:white}.preview small{font-size:10px;font-weight:900;letter-spacing:.15em}.preview strong{font-size:43px;line-height:.88;letter-spacing:-.08em;max-width:320px;z-index:1}.pinfo{padding:18px 21px}.pinfo b{font-size:16px}.pinfo p{font-size:13px;color:var(--muted);margin:4px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{border-top:2px solid var(--ink);padding-top:15px}.step small{font-size:11px;color:#888;font-weight:900}.step h3{font-size:18px;margin:12px 0 6px;letter-spacing:-.04em}.step p{font-size:13px;color:var(--muted);margin:0}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.pricecard{background:white;border:1px solid var(--line);border-radius:var(--r);padding:24px}.pricecard.best{background:#191a19;color:white;transform:translateY(-7px)}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.14em;font-weight:900;color:#85877f}.best .tag{color:var(--lime)}.pricecard h3{font-size:22px;margin:12px 0 2px}.sum{font-size:34px;font-weight:950;letter-spacing:-.07em;margin:13px 0}.pricecard ul{padding-left:18px;min-height:105px;color:var(--muted);font-size:14px}.best ul{color:#ccc}.pricecard .btn{width:100%;margin-top:9px}.best .btn{background:var(--lime);color:#171817}
+.about{background:#eceee5;border-radius:30px;padding:36px;display:grid;grid-template-columns:.7fr 1.3fr;gap:30px;align-items:center}.symbol{background:var(--pink);border-radius:24px;min-height:190px;display:grid;place-items:center;font-size:65px}.about h2{font-size:36px;line-height:1;letter-spacing:-.06em;margin:8px 0 12px}.about p{color:#5e625a;margin:0}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details{background:white;border:1px solid var(--line);border-radius:17px;padding:17px 19px}.faq summary{font-weight:800;cursor:pointer}.faq details p{color:var(--muted);font-size:14px;margin:12px 0 0}
+.contact{background:var(--lime);border-radius:30px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact h2{font-size:clamp(35px,5vw,55px);line-height:.96;letter-spacing:-.07em;margin:9px 0}.contact p{color:#4e5833;max-width:390px}.form{display:grid;gap:10px}.form input,.form textarea,.form select{width:100%;padding:14px 15px;border:1px solid #b6c77b;background:#ffffffb8;border-radius:13px;outline:none}.form textarea{min-height:100px;resize:vertical}.form .btn{background:#171817}.hint{font-size:11px;color:#56613a}
+footer{padding:28px 0 36px;font-size:12px;color:#777}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.art{min-height:380px}.services,.prices{grid-template-columns:1fr 1fr}.head{align-items:start;flex-direction:column}.steps{grid-template-columns:1fr 1fr}.about,.contact{grid-template-columns:1fr}.pricecard.best{transform:none}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.nav{height:65px}.links{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 22px;background:var(--bg);flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.navbtn{display:none}.burger{display:block}.hero{padding:45px 0 25px}h1{font-size:55px}.lead{font-size:16px}.art{min-height:335px}.browser{width:92%}.mock{min-height:245px}.mock h2{font-size:34px}.tile{font-size:10px;padding:11px 12px}.t1{top:20px}.t2{bottom:20px}section{padding:52px 0}.services,.showcase,.prices,.faq{grid-template-columns:1fr}.preview{height:205px}.steps{gap:22px}.about,.contact{padding:24px;border-radius:23px}.about h2{font-size:31px}.symbol{min-height:145px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><span>✳</span> PIXEL.STUDIO</a>
+<nav class="links" id="links"><a href="#services">Услуги</a><a href="#portfolio">Портфолио</a><a href="#process">Этапы</a><a href="#prices">Цены</a><a href="#faq">FAQ</a></nav>
+<a class="navbtn" href="#contact">Обсудить сайт ↗</a><button class="burger" id="burger" aria-label="Меню">☰</button>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+<div><div class="label"><span class="spark"></span> Создание сайтов под ключ · Удалённо</div>
+<h1>Ваш сайт.<br>Ваш стиль.<br><span class="marker">Ваш рост.</span></h1>
+<p class="lead">Создаю современные сайты для экспертов, мастеров и небольшого бизнеса. Продуманная структура, яркий дизайн и удобная мобильная версия.</p>
+<div class="actions"><a class="btn" href="#contact">Заказать сайт ↗</a><a class="btn light" href="#portfolio">Посмотреть концепции</a></div>
+<p class="note">Работа по техническому заданию и согласованным этапам. Общение можно вести в переписке.</p></div>
+<div class="art"><div class="orb"></div><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="mock"><div class="mocktop"><span>YOUR BRAND</span><span>HOME&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</span></div><h2>MAKE YOUR<br>IDEA REAL.</h2><p>Современный сайт, который рассказывает о вашем деле.</p><span class="mockbtn">УЗНАТЬ БОЛЬШЕ ↗</span></div></div><div class="tile t1">✦ Дизайн под ваш бренд</div><div class="tile t2">↗ Адаптация под телефон</div></div>
+</div>
+
+<section id="services"><div class="wrap"><div class="head"><div><div class="eyebrow">Что я создаю</div><h2>Сайты для ваших задач</h2></div><p>Подбираю формат под цель: представить услугу, собрать заявки или показать ассортимент.</p></div>
+<div class="services">
+<article class="card"><div class="ico a">▣</div><h3>Лендинг</h3><p>Одностраничный сайт с описанием предложения, преимуществами, ценами и формой заявки.</p><div class="cost">от 1 490 ₽</div></article>
+<article class="card"><div class="ico b">▤</div><h3>Сайт-визитка</h3><p>Компактная презентация специалиста или компании: обо мне, услуги, примеры работ и контакты.</p><div class="cost">от 990 ₽</div></article>
+<article class="card"><div class="ico c">▦</div><h3>Сайт-каталог</h3><p>Структурированная витрина товаров или услуг с категориями, карточками и кнопками связи.</p><div class="cost">от 2 490 ₽</div></article>
+</div></div></section>
+
+<section id="portfolio"><div class="wrap"><div class="head"><div><div class="eyebrow">Дизайн-концепции</div><h2>Примеры направлений</h2></div><p>Демонстрационные макеты. Они показывают возможный стиль будущего проекта, а не реальные сайты клиентов.</p></div>
+<div class="showcase">
+<article class="project"><div class="preview p1"><small>01 / BEAUTY STUDIO</small><strong>BEAUTY<br>IS YOUR<br>POWER.</strong></div><div class="pinfo"><b>Сайт для бьюти-мастера</b><p>Услуги, прайс, портфолио и запись.</p></div></article>
+<article class="project"><div class="preview p2"><small>02 / MODE BOUTIQUE</small><strong>LESS<br>BUT<br>BETTER.</strong></div><div class="pinfo"><b>Сайт магазина одежды</b><p>Каталог коллекции, карточки товаров и связь.</p></div></article>
+<article class="project"><div class="preview p3"><small>03 / EXPERT PAGE</small><strong>SHARE<br>WHAT YOU<br>KNOW.</strong></div><div class="pinfo"><b>Сайт эксперта</b><p>Презентация, направления работы и заявки.</p></div></article>
+<article class="project"><div class="preview p4"><small>04 / LOCAL BUSINESS</small><strong>GOOD<br>IDEAS<br>START HERE.</strong></div><div class="pinfo"><b>Сайт малого бизнеса</b><p>Информация о компании, преимущества и контакты.</p></div></article>
+</div></div></section>
+
+<section id="process"><div class="wrap"><div class="head"><div><div class="eyebrow">Понятный процесс</div><h2>От идеи до запуска</h2></div></div>
+<div class="steps">
+<div class="step"><small>ШАГ 01</small><h3>Задача и материалы</h3><p>Определяем цель сайта, аудиторию, стиль и нужные разделы.</p></div>
+<div class="step"><small>ШАГ 02</small><h3>Структура и дизайн</h3><p>Собираю страницы, тексты и визуальную концепцию.</p></div>
+<div class="step"><small>ШАГ 03</small><h3>Разработка</h3><p>Создаю адаптивный сайт и проверяю его на разных экранах.</p></div>
+<div class="step"><small>ШАГ 04</small><h3>Передача</h3><p>Передаю файлы и помогаю подготовить сайт к публикации.</p></div>
+</div></div></section>
+
+<section id="prices"><div class="wrap"><div class="head"><div><div class="eyebrow">Стартовые предложения</div><h2>Выберите формат</h2></div><p>Стартовые цены для первых заказов. Работа по готовому шаблону, с материалами от клиента и ограниченным объёмом правок.</p></div>
+<div class="prices">
+<article class="pricecard"><div class="tag">Быстрый старт</div><h3>Визитка</h3><div class="sum">990 ₽</div><ul><li>Одна простая страница</li><li>Готовый шаблон дизайна</li><li>Мобильная адаптация</li><li>Кнопка связи</li></ul><a class="btn light" href="#contact" data-plan="Сайт-визитка">Выбрать пакет</a></article>
+<article class="pricecard best"><div class="tag">Для продвижения</div><h3>Лендинг</h3><div class="sum">1 490 ₽</div><ul><li>До 5 блоков на странице</li><li>Готовый дизайн-шаблон</li><li>Кнопка заявки</li><li>Мобильная адаптация</li></ul><a class="btn" href="#contact" data-plan="Лендинг">Выбрать пакет ↗</a></article>
+<article class="pricecard"><div class="tag">Для ассортимента</div><h3>Каталог</h3><div class="sum">от 2 490 ₽</div><ul><li>До 10 карточек товаров</li><li>Простые категории</li><li>Кнопки заказа</li><li>Мобильная адаптация</li></ul><a class="btn light" href="#contact" data-plan="Сайт-каталог">Выбрать пакет</a></article>
+</div></div></section>
+
+<section><div class="wrap about"><div class="symbol">✳</div><div><div class="eyebrow">О подходе</div><h2>Не просто красиво. Ещё и удобно.</h2><p>Я создаю сайты с акцентом на понятную подачу, аккуратный визуал и удобство на смартфоне. Перед началом фиксируем объём работ, сроки и стоимость. Стартовые цены действуют для простых сайтов на готовой основе; дополнительные функции, домен и хостинг рассчитываются отдельно. Все детали можно согласовать в переписке.</p></div></div></section>
+
+<section id="faq"><div class="wrap"><div class="head"><div><div class="eyebrow">Частые вопросы</div><h2>Перед заказом</h2></div></div>
+<div class="faq">
+<details><summary>Нужно ли мне разбираться в сайтах?</summary><p>Нет. Достаточно рассказать о бизнесе, цели сайта и прислать материалы, которые уже есть.</p></details>
+<details><summary>Сайт будет открываться на телефоне?</summary><p>Да. Макет адаптируется под смартфоны, планшеты и большие экраны.</p></details>
+<details><summary>Можно ли добавить кнопку Telegram или WhatsApp?</summary><p>Да. Можно добавить кнопки связи, ссылки на мессенджеры и форму заявки.</p></details>
+<details><summary>Домен и хостинг входят в цену?</summary><p>Нет, домен и платный хостинг оплачиваются отдельно, если они нужны. Помогу подготовить файлы к публикации.</p></details>
+</div></div></section>
+
+<section id="contact"><div class="wrap contact"><div><div class="eyebrow">Расскажите о проекте</div><h2>Давайте создадим ваш сайт.</h2><p>Заполните короткую заявку. Она подготовит сообщение с деталями проекта. Перед публикацией сайта добавьте свой контакт в настройках ниже.</p></div>
+<form class="form" id="form"><input id="client" placeholder="Ваше имя" required><select id="kind" required><option value="">Какой сайт нужен?</option><option>Лендинг</option><option>Сайт-визитка</option><option>Сайт-каталог</option><option>Пока не определился(ась)</option></select><textarea id="brief" placeholder="Ниша, цель сайта, нужные разделы, желаемый срок"></textarea><button class="btn" type="submit">Подготовить заявку ↗</button><div class="hint" id="hint">Укажите Telegram username или email в коде сайта, чтобы подключить отправку.</div></form>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> PIXEL.STUDIO · Создание сайтов</span><span>Дизайн с идеей. Сайт с задачей. ✳</span></div></footer>
+<script>
+const nav=document.getElementById('links'),burger=document.getElementById('burger');
+burger.addEventListener('click',()=>{nav.classList.toggle('open');burger.textContent=nav.classList.contains('open')?'×':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');burger.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+// Замените на свой Telegram username без @ либо заполните email.
+const TELEGRAM_USERNAME='your_username';
+const CONTACT_EMAIL='';
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('kind').value=a.dataset.plan}));
+document.getElementById('form').addEventListener('submit',e=>{
+ e.preventDefault();
+ const msg=`Здравствуйте! Меня зовут ${document.getElementById('client').value}.\nМне нужен: ${document.getElementById('kind').value}.\nО проекте: ${document.getElementById('brief').value||'Расскажу дополнительно.'}`;
+ if(TELEGRAM_USERNAME!=='your_username')window.open(`https://t.me/${TELEGRAM_USERNAME}?text=${encodeURIComponent(msg)}`,'_blank');
+ else if(CONTACT_EMAIL)location.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Заявка на создание сайта')}&body=${encodeURIComponent(msg)}`;
+ else {if(navigator.clipboard)navigator.clipboard.writeText(msg);document.getElementById('hint').textContent='Заявка подготовлена. Добавьте Telegram username или email в код сайта для подключения отправки.';alert('Добавьте свой Telegram username или email в код сайта, чтобы получать заявки.');}
+});
+</script>
+</body></html>
